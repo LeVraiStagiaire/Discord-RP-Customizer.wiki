@@ -10,3 +10,9 @@ Once the program is launched, you can start editing your RP. You can customize a
  - Time elapsed
 
 Once finished, you just have to press the "Apply" button and your RP will be visible everywhere
+
+# 3. Saving the RP (not available for the moment)
+
+When you're done, you can save your RP. To do this, go to the "File" > "Save under...", then choose the name and location of the file, and validate to save the RP.
+
+**ADDITIONNAL** : You can set a name to your RP in the "Name" text box
