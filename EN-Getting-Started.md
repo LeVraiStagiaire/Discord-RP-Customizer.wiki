@@ -13,6 +13,6 @@ Once finished, you just have to press the "Apply" button and your RP will be vis
 
 # 3. Saving the RP (not available for the moment)
 
-When you're done, you can save your RP. To do this, go to the "File" > "Save under...", then choose the name and location of the file, and validate to save the RP.
+When you're done, you can save your RP. To do this, go to the "File" > "Save as...", then choose the name and location of the file, and validate to save the RP.
 
 **ADDITIONNAL** : You can set a name to your RP in the "Name" text box
